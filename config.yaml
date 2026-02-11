@@ -1,0 +1,7 @@
+policies:
+  high: block
+  medium: warn
+  low: allow
+
+logging:
+  enabled: true

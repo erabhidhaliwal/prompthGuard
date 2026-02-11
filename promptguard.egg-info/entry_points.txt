@@ -1,0 +1,2 @@
+[console_scripts]
+promptguard = promptguard.cli:run

@@ -1,0 +1,45 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "promptguard"
+version = "0.1.0"
+description = "Local-first AI prompt security and DLP tool"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [
+  { name = "PromptGuard AI" }
+]
+
+dependencies = [
+  "typer>=0.9.0",
+  "rich>=13.0.0",
+  "pyyaml>=6.0"
+]
+
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["promptguard*"]
+
+[project.scripts]
+promptguard = "promptguard.cli:run"
+promptguard-dev = "promptguard.dev:run"
+
+
+
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "promptguard"
+version = "0.1.0"
+description = "Local-first AI prompt security scanner"
+authors = [{ name = "Abhishek Dhaliwal" }]
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = ["typer", "rich"]
+
